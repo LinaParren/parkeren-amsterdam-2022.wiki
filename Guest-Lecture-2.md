@@ -1,5 +1,4 @@
-**Clarify** 
-
+Wimer Hazenberg
 <br>
 
 _Information design -> maak complexe dingen helder_
