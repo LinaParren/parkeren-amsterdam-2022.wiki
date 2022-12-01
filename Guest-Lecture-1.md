@@ -7,7 +7,7 @@ Innovation - do new things <br>
 
 <br>
 
-**_titel_**
+**Table**
 <table id="data">
   <tr>
     <th>Data quality</th>
@@ -16,22 +16,22 @@ Innovation - do new things <br>
     <th>Operational excellence</th>
   </tr>
   <tr>
-    <td>????</td>
+    <td></td>
     <td>Conversion intent</td>
     <td>Product recommender</td>
     <td>Demand forecasting</td>
   </tr>
   <tr>
-    <td>????</td>
-    <td>????</td>
-    <td>????</td>
-    <td>????</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>????</td>
-    <td>????</td>
-    <td>????</td>
-    <td>????</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -44,7 +44,6 @@ sales team goes to work -> data discovery <br>
 
 <br>
 
-**_titel_** <br>
 Python + SQL <br>
 (also: Bash, Terraform, JS) <br>
 
