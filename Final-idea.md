@@ -1,0 +1,4 @@
+I chose to go with the topic of parking in Amsterdam. As a resident of Amsterdam, I know how annoying it is to find a parking spot here. Not only is there never any room, it is also very expensive. This can startle you when you pull up to a parking garage and see the price you have to pay per hour. I always like to be prepared and would love to have a map which helps me. That is why I am going to make a map, of Amsterdam. Amsterdam has parking zones which each have a specific amount of euros you need to pay per hour. Using a map to give an overview of where these zone are, with the corresponding price, lets you see in advance how much you'll be paying. No more surprises when you need to find a parking spot! <br>
+
+Municipality of Amsterdam had provided a dataset with the different zones and the coordinates for each zone. That is the dataset that I will be using. <br>
+_https://www.amsterdam.nl/parkeren-verkeer/parkeertarieven/_
