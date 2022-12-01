@@ -1,4 +1,4 @@
-### Assignment
+### Visualisation, based on data
 For the assignment in this course, I need to choose a topic with a dataset which I can visualise. <br>
 So, the first week was dedicated to finding a topic that I want to make this visualisation about. I can't make a visualisation if I don't have a dataset, so I need that to. I can't be just a dataset, I need to find a dataset that is suited for making a visualisation about it. <br>
 I made the visualisation using HTML, CSS and JavaScript, written in Visual Studio Code. The written code needed to be saved somewhere where nothing can happen to it. I also needed to be able to update the code in an easy way. That is why I chose to use GitHub. It is easy to use and my code is save. <br>
