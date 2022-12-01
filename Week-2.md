@@ -23,3 +23,7 @@ I chose to go with the topic of parking in Amsterdam. As a resident of Amsterdam
 
 Municipality of Amsterdam had provided a dataset with the different zones and the coordinates for each zone. That is the dataset that I will be using. <br>
 _https://www.amsterdam.nl/parkeren-verkeer/parkeertarieven/_
+
+
+### Leaflet
+Now with my topic in mind, I needed a map to plot the data on. I decided to go with Leaflet. I figured out how to load a map and added it using JavaScript. I went with their default, which is OpenStreetMap. I figured I could always change the map later when I want, but first focus on getting my idea into a visualisation. 
