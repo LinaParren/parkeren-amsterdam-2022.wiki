@@ -1,0 +1,2 @@
+### Fix for checkboxes
+With my checkboxes not working on the polygons, I went to my teacher for help. He helpen me let the checkboxes address the polygons that rolled out of the function. That way, when a checkbox was checked the corresponding coordinates were selected. We then need to add color 
