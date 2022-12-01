@@ -7,8 +7,8 @@ _Visit visualisation <a href="https://tech-track-22-23f.vercel.app">here</a>!_
 
 ### Styling
 During the previous few weeks, I spent most of my time working out the function behind my visualisation. I worked with JavaScript and HTML to make it work. With most of it being done at the start of this week, it was time to focus on styling. I made sketches using Adobe XD to visualise what I wanted to show, before writing it in CSS. This allowed me to easily make changes in the sketches and making sure it was how I wanted it, to keep me from losing time when implementing it in CSS. 
-<img width="500" alt="screen1" src="https://user-images.githubusercontent.com/54841398/205121780-769a7e95-846f-49b1-aaf4-973148de70c8.png">
-<img width="500" alt="screen2" src="https://user-images.githubusercontent.com/54841398/205121785-7423aabd-1537-4e0a-8ed1-8afb2b708dae.png">
+<img width="400" alt="screen1" src="https://user-images.githubusercontent.com/54841398/205121780-769a7e95-846f-49b1-aaf4-973148de70c8.png">
+<img width="400" alt="screen2" src="https://user-images.githubusercontent.com/54841398/205121785-7423aabd-1537-4e0a-8ed1-8afb2b708dae.png">
 
 <br>
 
