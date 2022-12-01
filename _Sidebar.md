@@ -16,7 +16,7 @@
 
 <a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 5">Week 5</a>
 
-<a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 6">Week 6</a>
+<a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 6">Week 6</a> <br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23f/wiki/End result">End result</a>
 
 ## 👨🏻‍🏫 Guest lectures
