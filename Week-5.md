@@ -1,2 +1,3 @@
 ### Fix for checkboxes
-With my checkboxes not working on the polygons, I went to my teacher for help. He helpen me let the checkboxes address the polygons that rolled out of the function. That way, when a checkbox was checked the corresponding coordinates were selected. We then need to add color 
+With my checkboxes not working on the polygons, I went to my teacher for help. He helped me let the checkboxes address the polygons that rolled out of the function. That way, when a checkbox was checked the corresponding coordinates were selected. On top of that, we addressed the piece of code that gives each polygon its color. That piece of code was changed in a way that it added color only when the checkbox is checked, not before that. Due to the change in that code, the checkboxes were doing their job. Selecting a polygon when it is called for and adding color to that polygon on the map (of course also removing the color when the checkbox is no longer checked).
+
