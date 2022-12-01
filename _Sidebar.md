@@ -8,7 +8,7 @@
 <a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 1">Week 1</a>
 
 <a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 2">Week 2</a> <br>
- &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Ideas for a dataset">Ideas for a suitable dataset</a>
+ &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Final idea">Final idea for a visualisation</a>
 
 <a href="https://github.com/LinaParren/tech-track-22-23f/wiki/Week 3">Week 3</a>
 
