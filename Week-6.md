@@ -6,8 +6,8 @@ I wanted to make sure my visualisation is accessible for everyone. Therefore, I 
 
 ### Styling
 During the previous few weeks, I spent most of my time working out the function behind my visualisation. I worked with JavaScript and HTML to make it work. With most of it being done at the start of this week, it was time to focus on styling. I made sketches using Adobe XD to visualise what I wanted to show, before writing it in CSS. This allowed me to easily make changes in the sketches and making sure it was how I wanted it, to keep me from losing time when implementing it in CSS. 
-`_**FOTOS UIT ADOBE XD**_`
-
+<img width="600" alt="Screen 1" src="https://user-images.githubusercontent.com/54841398/205121154-b8b325fc-a2e2-45fc-99ce-3a72b3656a1a.png">
+<img width="600" alt="Screen 2" src="https://user-images.githubusercontent.com/54841398/205121164-807f1906-ac3f-47a8-b918-354a2a52e3d6.png">
 <br>
 
 ### Final parts
