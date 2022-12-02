@@ -38,8 +38,7 @@ https://www.freecodecamp.org/news/how-to-read-json-file-in-javascript/
 https://leafletjs.com/examples/quick-start/
 https://leafletjs.com/examples/geojson/
 https://leafletjs.com/reference.html#polygon
-
-zoeken met: https://www.google.com/search?client=safari&rls=en&q=loop+over+object+keys&ie=UTF-8&oe=UTF-8#bsht=CgRmYnNtEh8IBDABEAAYEToVbG9vcCBvdmVyIG9iamVjdCBrZXlz
+https://www.google.com/search?client=safari&rls=en&q=loop+over+object+keys&ie=UTF-8&oe=UTF-8#bsht=CgRmYnNtEh8IBDABEAAYEToVbG9vcCBvdmVyIG9iamVjdCBrZXlz
 
 <br>
 
@@ -52,11 +51,10 @@ https://stackoverflow.com/questions/54130575/php-include-another-file-loop-over-
 
 ## Week 5
 
-### .....
+### Color polygons
 https://github.com/cenuno/shiny/blob/master/Interactive_UI/Dynamic_Legend/server.R
-
-??? https://discourse.psychopy.org/t/how-to-make-polygons-change-color-when-pressed/19282/2
-??? https://github.com/Kanahiro/Leaflet.Control.Appearance
+https://discourse.psychopy.org/t/how-to-make-polygons-change-color-when-pressed/19282/2
+https://github.com/Kanahiro/Leaflet.Control.Appearance
 
 <br>
 
