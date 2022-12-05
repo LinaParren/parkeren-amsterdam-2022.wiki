@@ -35,10 +35,10 @@ https://www.freecodecamp.org/news/how-to-read-json-file-in-javascript/ <br>
 ## Week 3
 
 ### Leaflet
-https://leafletjs.com/examples/quick-start/
-https://leafletjs.com/examples/geojson/
-https://leafletjs.com/reference.html#polygon
-https://www.google.com/search?client=safari&rls=en&q=loop+over+object+keys&ie=UTF-8&oe=UTF-8#bsht=CgRmYnNtEh8IBDABEAAYEToVbG9vcCBvdmVyIG9iamVjdCBrZXlz
+https://leafletjs.com/examples/quick-start/ <br>
+https://leafletjs.com/examples/geojson/ <br>
+https://leafletjs.com/reference.html#polygon <br>
+https://www.google.com/search?client=safari&rls=en&q=loop+over+object+keys&ie=UTF-8&oe=UTF-8#bsht=CgRmYnNtEh8IBDABEAAYEToVbG9vcCBvdmVyIG9iamVjdCBrZXlz 
 
 <br>
 
