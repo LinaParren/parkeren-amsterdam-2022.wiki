@@ -26,9 +26,9 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/image-orientation
 ## Week 2
 
 ### Import dataset to JS
-https://bobbyhadz.com/blog/javascript-import-json-file#import-a-json-file-in-nodejs
-https://api.jquery.com/jQuery.getJSON/
-https://www.freecodecamp.org/news/how-to-read-json-file-in-javascript/
+https://bobbyhadz.com/blog/javascript-import-json-file#import-a-json-file-in-nodejs <br>
+https://api.jquery.com/jQuery.getJSON/ <br>
+https://www.freecodecamp.org/news/how-to-read-json-file-in-javascript/ <br>
 
 <br>
 
